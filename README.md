@@ -1,4 +1,4 @@
-# 🛡️ The Creed Chronicles: 15 Years of Data Odyssey
+# 🛡️ The Creed Chronicles: 18 Years of Data Odyssey
 ## An End-to-End SQL & Analysis of the Assassin's Creed Franchise
 This is my first end-to-end data project. I am actively learning and welcome any feedback!
 
@@ -15,12 +15,12 @@ Demonstrate BI Architecture: Build a multi-layered dashboard ecosystem in Power 
 
 Complex Data Modeling: Connect disparate data points—ranging from financial budgets and revenue to map sizes (km²) and skill tree complexity—into a single cohesive Star Schema.
 
-Storytelling with Data: Move beyond simple charts to create a "visual narrative" that explains the 15-year evolution of a global entertainment franchise.
+Storytelling with Data: Move beyond simple charts to create a "visual narrative" that explains the 18-year evolution of a global entertainment franchise.
 
 Technical Mastery: Showcase advanced DAX measures and ETL processes required to clean and normalize "noisy" historical data for professional-grade reporting.
 
 ## 🚀 Key Features
-Normalized SQL Database: A robust schema of 15+ tables tracking everything from financial budgets to Piece of Eden lore.
+Normalized SQL Database: A robust schema of 11 tables tracking everything from financial budgets to Piece of Eden lore.
 Advanced Analytics: Custom KPIs like "Content Bloat Factor," "Mission Density," and "Revenue Efficiency."
 Interactive UI/UX: A high-end Power BI dashboard designed with a custom dark/gold "Animus" theme.
 Drill-Through Capabilities: Seamless navigation from a high-level "Global Ledger" to a granular "Game Archive" and "Individual Game Dossiers."
@@ -41,7 +41,7 @@ The database is structured to ensure zero redundancy and high performance. Key t
 * **Dim_Lore:** Historical figures, landmarks, and artifacts.
 
 ## 📊 Business Insights Developed
-* **The RPG Pivot:** Identified that while development budgets grew by **800%**, the move to the RPG era resulted in the franchise's first **$1 Billion** title (*Valhalla*).
+* **The RPG Pivot:** Identified that while development budgets grew by **700%**, the move to the RPG era resulted in the franchise's first **$1 Billion** title (*Odyssey*).
 * **The Density Paradox:** Visualized how map sizes increased by over **1,000%**, but "Mission Density" dropped significantly, indicating a shift in world-building philosophy.
 * **The Bloat Gap:** Analyzed the increasing gap between Main Story length and 100% Completion time, highlighting the "Value for Money" strategy in newer titles.
 
